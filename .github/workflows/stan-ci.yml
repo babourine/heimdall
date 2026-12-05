@@ -34,9 +34,7 @@ jobs:
         run: make go-tidy-check
       - name: go vet
         run: make go-vet
-      - name: staticcheck
-        # Non-blocking until the first run's findings are triaged; remove this line to enforce.
-        continue-on-error: true
+      - name: static check
         run: make go-lint
 
   go-test:

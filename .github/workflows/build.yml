@@ -2,6 +2,8 @@ name: Build and Test
 
 on:
   workflow_dispatch:
+  push:
+    branches: [stan_main] # fork only, keep out of upstream PRs
   pull_request:
 
 permissions:
